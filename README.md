@@ -69,7 +69,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <p>*Create user and password for "client-1".</p><br>
 <img width="760" height="91" alt="windows 11 pro image" src="https://github.com/user-attachments/assets/65eb0885-7e48-44bd-92c1-66bec8e39c7a" /><br><br>
 
-<h3>Step 8: </h3>
+<h3>Step 8: Set "client-1" VM DNS settings to "dc-1" VM private IP.</h3>
 
 
 
