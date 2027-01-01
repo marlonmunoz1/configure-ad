@@ -69,7 +69,24 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <p>*Create user and password for "client-1".</p><br>
 <img width="760" height="91" alt="windows 11 pro image" src="https://github.com/user-attachments/assets/65eb0885-7e48-44bd-92c1-66bec8e39c7a" /><br><br>
 
-<h3>Step 8: Set "client-1" VM DNS settings to "dc-1" VM private IP.</h3>
+<h3>Step 8: Set "client-1" VM DNS settings to "dc-1" VM private IP ("client-1" -> Network -> Network Settings -> Network Interface -> Settings -> DNS Servers -> Set Custom DNS Server to "dc-1" private IP).</h3><br>
+<img width="956" height="226" alt="change dns client-1" src="https://github.com/user-attachments/assets/04ef6bfc-415c-466e-8fcd-434a7a8ce46b" /><br><br>
+
+<h3>Step 9: Now restart "client-1" VM.</h3><br>
+<img width="412" height="264" alt="restart client 1vm" src="https://github.com/user-attachments/assets/ad1f6f26-14bf-4def-af13-59d1bc36ce49" /><br><br>
+
+<h3>Step 10: Login to "client-1" VM via Remote Desktop Connection using "client-1" public IP.</h3><br>
+
+<h3>Step 11: Open PowerShell and run "ping (dc-1 private IP)" and verify connection.</h3><br>
+<img width="788" height="455" alt="ping dc-1 private ip" src="https://github.com/user-attachments/assets/31281b30-2870-462f-be7e-f9d8cca0d5a7" /><br><br>
+
+<h3>Step 12: In PowerShell, run "ipconfig /all" and verify the DNS settings show dc-1's private IP".</h3><br>
+<img width="418" height="19" alt="ip config all" src="https://github.com/user-attachments/assets/2676934a-a0a7-4bab-b943-edf9a1640fb3" /><br><br>
+
+
+
+<h2>Deployment and Configuration Steps- Part 2</h2>
+
 
 
 
