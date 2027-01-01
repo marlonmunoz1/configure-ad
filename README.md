@@ -83,7 +83,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <h3>Step 12: In PowerShell, run "ipconfig /all" and verify the DNS settings show dc-1's private IP.</h3><br>
 <img width="418" height="19" alt="ip config all" src="https://github.com/user-attachments/assets/2676934a-a0a7-4bab-b943-edf9a1640fb3" /><br><br><br><br>
 
-<h2>------------------------------------------------</h2>
+<h2>------------------------------------------------------------------------</h2>
 
 <h2>Deployment and Configuration Steps - Part 2</h2>
 
