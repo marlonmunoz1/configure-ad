@@ -37,10 +37,17 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <p>*When creating add VM to Resource Group that you just made.</p>
 <p>*For image on VM select Windows Server Datacenter Azure Edition x64.</p>
-<p>*Make sure size is at least 2 vcpus.</p><br>
+<p>*Make sure size is at least 2 vcpus.</p>
+<p>*Create user and password for dc-1.</p><br>
 <img width="787" height="235" alt="windows server azure with 2vcpus" src="https://github.com/user-attachments/assets/dcf36364-eba1-405d-b1b9-16d5eb3b9c49" /><br><br>
 
-<h3>Step 4: After Domain Controller VM creation, set private IP of VM to static (dc-1 -> </h3><br>
+<h3>Step 4: After Domain Controller VM creation, set private IP of VM to static ("dc-1" -> Network -> Network Settings -> Network Interface -> ipconfig1 -> Allocation -> Static).</h3><br>
+<img width="560" height="209" alt="private ip set to static" src="https://github.com/user-attachments/assets/6cd909ae-8f8a-4fcc-a411-794d925cadf6" /><br><br>
+
+
+<h3></h3>
+
+
 
 
 
