@@ -46,7 +46,26 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <img width="560" height="209" alt="private ip set to static" src="https://github.com/user-attachments/assets/6cd909ae-8f8a-4fcc-a411-794d925cadf6" /><br><br>
 
 
-<h3></h3>
+<h3>Step 5: Connect to "dc-1" VM via Remote Desktop Connection using it's public IP Address.</h3>
+<p>*If everything done successfully, upon login you should see Server Manager pop up on screen.</p><br>
+<img width="891" height="493" alt="server manager pop up after rdp" src="https://github.com/user-attachments/assets/73350331-6041-422e-88a0-48270a677cb1" /><br><br>
+
+<h3>Step 6: Disable Firewall on VM.</h3><br>
+
+<p>A - On home screen right click the windows logo and click "Run".</p><br>
+<img width="641" height="665" alt="right click windows and click run" src="https://github.com/user-attachments/assets/3f6bfb8a-30a0-42a6-acf9-91267852f1fb" /><br><br>
+
+
+<p>B - Run "wf.msc"</p><br>
+<img width="406" height="224" alt="now run wf msc" src="https://github.com/user-attachments/assets/92818a9b-beb4-4599-af16-0c6c25612bd1" /><br><br>
+
+<p>C - In "Windows Defender Firewall Properties" turn off all Firewalls except in IPsec settings.</p><br>
+<img width="395" height="221" alt="all three fw off" src="https://github.com/user-attachments/assets/566f44f1-827d-4b7b-9f08-0f027b325fef" /><br><br>
+
+
+
+
+
 
 
 
