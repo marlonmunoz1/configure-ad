@@ -59,8 +59,10 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <p>B - Run "wf.msc"</p><br>
 <img width="406" height="224" alt="now run wf msc" src="https://github.com/user-attachments/assets/92818a9b-beb4-4599-af16-0c6c25612bd1" /><br><br>
 
-<p>C - In "Windows Defender Firewall Properties" turn off all Firewalls except in IPsec settings.</p><br>
+<p>C - In "Windows Defender Firewall Properties" turn off all Firewalls except in IPsec settings(just for lab purposes to test connectivity between VMs).</p><br>
 <img width="395" height="221" alt="all three fw off" src="https://github.com/user-attachments/assets/566f44f1-827d-4b7b-9f08-0f027b325fef" /><br><br>
+
+<h3>Step</h3>
 
 
 
