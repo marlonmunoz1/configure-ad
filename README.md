@@ -36,9 +36,9 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <h3>Step 3: Create a Domain Controller Virtual Machine named "dc-1".</h3>
 
-<p>*Set in same region as Resource Group.</p>
+<p>*Add to Resourc Group made previously and set as same region.</p>
 <p>*For image on VM select Windows Server Datacenter Azure Edition x64.</p>
-<p>*Make sure size is at least 2 vcpus.</p>
+<p>*Select a size that is at least 2 vcpus.</p>
 <p>*Create user and password for dc-1.</p><br>
 <img width="787" height="235" alt="windows server azure with 2vcpus" src="https://github.com/user-attachments/assets/dcf36364-eba1-405d-b1b9-16d5eb3b9c49" /><br><br>
 
