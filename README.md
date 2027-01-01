@@ -15,7 +15,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <h2>Operating Systems Used </h2>
 
-- Windows Server 2022
+- Windows Server 2025
 - Windows 11 (25H2)
 
 <h2>High-Level Deployment and Configuration Steps</h2>
@@ -62,7 +62,14 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <p>C - In "Windows Defender Firewall Properties" turn off all Firewalls except in IPsec settings(just for lab purposes to test connectivity between VMs).</p><br>
 <img width="395" height="221" alt="all three fw off" src="https://github.com/user-attachments/assets/566f44f1-827d-4b7b-9f08-0f027b325fef" /><br><br>
 
-<h3>Step</h3>
+<h3>Step 7: Create Client Virtual Machine named "client-1".</h3><br>
+
+<p>*Set same region and Resource Group as "dc-1" VM.</p>
+<p>*Select Windows 11 Pro image and a size of at least 2 vcpus.</p>
+<p>*Create user and password for "client-1"</p><br>
+<img width="760" height="91" alt="windows 11 pro image" src="https://github.com/user-attachments/assets/65eb0885-7e48-44bd-92c1-66bec8e39c7a" /><br><br>
+
+
 
 
 
