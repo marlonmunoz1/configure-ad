@@ -30,13 +30,13 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <h3>Step 1: In Microsoft Azure create a Resource Group</h3><br>
 <img width="382" height="197" alt="login azure create resource group" src="https://github.com/user-attachments/assets/113fdd89-b48f-41c9-b47e-b03486c4b9ab" /><br><br>
 
-<h3>Step 2: Now in Azure create a Virtual Network.</h3>
+<h3>Step 2: Now in Azure create a Virtual Network named "AD-Vnet".</h3>
 <p>*Make sure region is same as Resource Group.</p><br>
 <img width="205" height="166" alt="search vnet" src="https://github.com/user-attachments/assets/b2fc40b1-1bc3-4537-9aa4-e97bfa91eb09" /><br><br>
 
 <h3>Step 3: Create a Domain Controller Virtual Machine named "dc-1".</h3>
 
-<p>*Add to Resourc Group made previously and set as same region.</p>
+<p>*Add to same Virtual Network and Resource Group made previously with same region.</p>
 <p>*For image on VM select Windows Server Datacenter Azure Edition x64.</p>
 <p>*Select a size that is at least 2 vcpus.</p>
 <p>*Create user and password for dc-1.</p><br>
@@ -64,11 +64,12 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <h3>Step 7: Create Client Virtual Machine named "client-1".</h3><br>
 
-<p>*Set same region and Resource Group as "dc-1" VM.</p>
+<p>*Set same region, Virtual Network, and Resource Group as "dc-1" VM.</p>
 <p>*Select Windows 11 Pro image and a size of at least 2 vcpus.</p>
-<p>*Create user and password for "client-1"</p><br>
+<p>*Create user and password for "client-1".</p><br>
 <img width="760" height="91" alt="windows 11 pro image" src="https://github.com/user-attachments/assets/65eb0885-7e48-44bd-92c1-66bec8e39c7a" /><br><br>
 
+<h3>Step 8: </h3>
 
 
 
