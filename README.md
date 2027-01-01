@@ -20,17 +20,30 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <h2>High-Level Deployment and Configuration Steps</h2>
 
-- Step 1
+- Setup Virtual Machines and prepare Active Directory Infrastructure
 - Step 2
 - Step 3
 - Step 4
 
-<h2>Deployment and Configuration Steps</h2>
+<h2>Deployment and Configuration Steps- Part 1</h2>
 
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
+<h3>Step 1: In Microsoft Azure create a Resource Group</h3><br>
+<img width="382" height="197" alt="login azure create resource group" src="https://github.com/user-attachments/assets/113fdd89-b48f-41c9-b47e-b03486c4b9ab" /><br><br>
+
+<h3>Step 2: Now in Azure create a Virtual Network.</h3><br>
+<img width="205" height="166" alt="search vnet" src="https://github.com/user-attachments/assets/b2fc40b1-1bc3-4537-9aa4-e97bfa91eb09" /><br><br>
+
+<h3>Step 3: Create a Domain Controller Virtual Machine named "dc-1".</h3><br>
+
+<p>*When creating add VM to Resource Group that you just made.</p>
+<p>*For image on VM select Windows Server Datacenter Azure Edition x64.</p>
+<p>*Make sure size is at least 2 vcpus.</p><br>
+<img width="787" height="235" alt="windows server azure with 2vcpus" src="https://github.com/user-attachments/assets/dcf36364-eba1-405d-b1b9-16d5eb3b9c49" /><br><br>
+
+<h3>Step 4: After Domain Controller VM creation, set private IP of VM to static (dc-1 -> </h3><br>
+
+
+
+
+
 <br />
