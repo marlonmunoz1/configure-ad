@@ -25,7 +25,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 - Step 3
 - Step 4
 
-<h2>Deployment and Configuration Steps- Part 1</h2>
+<h2>Deployment and Configuration Steps - Part 1</h2>
 
 <h3>Step 1: In Microsoft Azure create a Resource Group</h3><br>
 <img width="382" height="197" alt="login azure create resource group" src="https://github.com/user-attachments/assets/113fdd89-b48f-41c9-b47e-b03486c4b9ab" /><br><br>
@@ -46,7 +46,7 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <img width="560" height="209" alt="private ip set to static" src="https://github.com/user-attachments/assets/6cd909ae-8f8a-4fcc-a411-794d925cadf6" /><br><br>
 
 
-<h3>Step 5: Connect to "dc-1" VM via Remote Desktop Connection using it's public IP Address.</h3>
+<h3>Step 5: Connect to "dc-1" VM via Remote Desktop Connection using its public IP Address.</h3>
 <p>*If everything done successfully, upon login you should see Server Manager pop up on screen.</p><br>
 <img width="891" height="493" alt="server manager pop up after rdp" src="https://github.com/user-attachments/assets/73350331-6041-422e-88a0-48270a677cb1" /><br><br>
 
@@ -80,12 +80,12 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <h3>Step 11: Open PowerShell and run "ping (dc-1 private IP)" and verify connection.</h3><br>
 <img width="788" height="455" alt="ping dc-1 private ip" src="https://github.com/user-attachments/assets/31281b30-2870-462f-be7e-f9d8cca0d5a7" /><br><br>
 
-<h3>Step 12: In PowerShell, run "ipconfig /all" and verify the DNS settings show dc-1's private IP".</h3><br>
+<h3>Step 12: In PowerShell, run "ipconfig /all" and verify the DNS settings show dc-1's private IP.</h3><br>
 <img width="418" height="19" alt="ip config all" src="https://github.com/user-attachments/assets/2676934a-a0a7-4bab-b943-edf9a1640fb3" /><br><br>
 
 
 
-<h2>Deployment and Configuration Steps- Part 2</h2>
+<h2>Deployment and Configuration Steps - Part 2</h2>
 
 
 
